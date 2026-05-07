@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Surio | Web Developer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="portfolio-shell">
+    <nav class="top-nav" aria-label="Primary navigation">
+      <a class="brand" href="#hero">ALEX<span></span></a>
+      <div class="nav-links">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a class="talk-button" href="#contact">Let's Talk</a>
+    </nav>
+
+    <header id="hero" class="hero">
+      <div class="hero-copy">
+        <p class="intro">Hi, I'm Alex Surio!</p>
+        <h1>Web <span>Developer</span></h1>
+        <p class="summary">
+          I create responsive, clean, and user-friendly websites with a focus on
+          thoughtful layouts, clear interactions, and modern web technologies.
+        </p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#experience">Projects</a>
+          <a class="secondary-button" href="#contact">Hire Me</a>
+        </div>
+        <div class="social-links" aria-label="Social links">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+
+      <div class="hero-image" aria-label="Portrait of Alex Surio">
+        <img
+          src="assets/profile.jpg"
+          alt="Professional portfolio portrait"
+        >
+      </div>
+    </header>
+
+    <section id="about" class="section-band">
+      <h2>About Me</h2>
+      <p>
+        I am an aspiring web developer with a passion for creating responsive
+        websites. I enjoy solving problems, learning new technologies, and
+        building interfaces that feel easy to use.
+      </p>
+    </section>
+
+    <section id="experience" class="section-band two-column">
+      <div>
+        <h2>Experience</h2>
+        <article class="mini-card">
+          <h3>Participate in School Activities</h3>
+          <p>UEP | 2024 - Present</p>
+          <ul>
+            <li>Assisted in organizing sports events and student activities.</li>
+            <li>Helped manage participants, schedules, and event materials.</li>
+            <li>Worked with classmates and teachers to ensure activities ran smoothly.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div>
+        <h2>Education</h2>
+        <article class="mini-card">
+          <h3>Bachelor of Science in Information Technology</h3>
+          <p>University of Eastern Philippines | 2025</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section-band">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Responsive Design</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section-band contact-section">
+      <h2>Contact</h2>
+      <form action="#" method="post">
+        <div class="form-grid">
+          <label>
+            Name
+            <input type="text" name="name" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required>
+          </label>
+        </div>
+        <label>
+          Subject
+          <input type="text" name="subject" required>
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Alex Surio</p>
+  </footer>
+</body>
+</html>
